@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you reference These Guys Know benchmark scores or datasets, please cite them using the metadata below."
+title: "These Guys Know Independent AI Model Benchmarks"
+authors:
+  - name: "These Guys Know"
+    website: "https://theseguysknow.io"
+    email: "info@theseguysknow.io"
+version: "1.1"
+date-released: "2026-11-28"
+doi: "10.5281/zenodo.24954093"
+url: "https://theseguysknow.io/ai-model-benchmark/"
+repository-code: "https://github.com/theseguysknow/tgk-ai-benchmarks"
+keywords:
+  - ai-benchmarks
+  - llm-evaluation
+  - hallucination
+  - open-datasets
+  - coding-agents
