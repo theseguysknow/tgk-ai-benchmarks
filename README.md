@@ -23,6 +23,11 @@ Interactive multi-category standings live at [theseguysknow.io/ai/rankings/](htt
 - **Reasoning effort cost cliffs:** On our 15-puzzle hard set, `Claude Opus 5.5` on Max solved one more puzzle than on Low while costing 12 times as much per solve.
 - **Real video generation costs versus sticker price:** Single 10-second 720p clips ran $1 to $3.60 raw, while usable clips landed between $3 and $13 once retries were counted. Across APIs selling the exact same `Seedance 2.5` model, a 58-second film cost roughly $161 on BytePlus, $246 on WaveSpeed, and $331 on fal.ai.
 
+## Auditable Data & Scoring Rubrics in This Repo
+
+- [`data/summary_by_model.csv`](data/summary_by_model.csv) and [`data/hallucinations.csv`](data/hallucinations.csv): Edition 1 per-model summary scores and 24-trap hallucination records mirrored verbatim from Hugging Face.
+- [`rules/TESTED-SCORE-DEFINITION.md`](rules/TESTED-SCORE-DEFINITION.md), [`rules/CODING-SCORE-DEFINITION.md`](rules/CODING-SCORE-DEFINITION.md), [`rules/WRITING-SCORE-DEFINITION.md`](rules/WRITING-SCORE-DEFINITION.md), and [`rules/RULES-ROUND-3.md`](rules/RULES-ROUND-3.md): exact grading definitions and scoring formulas.
+
 ## Edition 2 Status
 
 Edition 2 testing is currently in progress. Raw outputs, updated per-model scorecards, and Zenodo DOIs will be added to this repository upon publication.
